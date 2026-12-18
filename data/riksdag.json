@@ -1,10 +1,61 @@
 {
-  "updated": "2026-12-17 11:51 UTC",
+  "updated": "2026-12-18 11:31 UTC",
   "status": "synced",
   "session": "2026/27, 2025/26, 2024/25",
   "source": "https://data.riksdagen.se/dataset/katalog/dataset-votering.html",
   "note": "Endast registrerade ledamotsröster. Omfattar de senaste 125 voteringarna per riksmöte samt övriga voteringar i de betänkanden som ingår.",
   "votes": [
+    {
+      "party_votes": {
+        "C": {
+          "Frånvarande": 3,
+          "Ja": 22
+        },
+        "KD": {
+          "Ja": 20,
+          "Frånvarande": 2
+        },
+        "L": {
+          "Ja": 17,
+          "Frånvarande": 2
+        },
+        "M": {
+          "Frånvarande": 7,
+          "Ja": 63
+        },
+        "MP": {
+          "Nej": 20,
+          "Frånvarande": 2
+        },
+        "S": {
+          "Frånvarande": 10,
+          "Nej": 89
+        },
+        "SD": {
+          "Ja": 53,
+          "Frånvarande": 9
+        },
+        "V": {
+          "Nej": 27,
+          "Frånvarande": 3
+        }
+      },
+      "totals": {
+        "Frånvarande": 38,
+        "Ja": 175,
+        "Nej": 136
+      },
+      "date": "2026-12-16",
+      "document": "UbU2",
+      "point": "1",
+      "title": "Utgiftsområde 15 Studiestöd",
+      "id": "82E75974-EF23-45DD-BE79-EF3FD332C85D",
+      "session": "2026/27",
+      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=UbU2&punkt=1&utformat=HTML",
+      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01ubu2/",
+      "point_title": "Mål för utgiftsområde 15",
+      "decision": "committee_approved"
+    },
     {
       "party_votes": {
         "C": {
@@ -32,8 +83,113 @@
           "Frånvarande": 10
         },
         "SD": {
-          "Frånvarande": 8,
-          "Ja": 54
+          "Ja": 53,
+          "Frånvarande": 9
+        },
+        "V": {
+          "Nej": 27,
+          "Frånvarande": 3
+        }
+      },
+      "totals": {
+        "Ja": 175,
+        "Nej": 136,
+        "Frånvarande": 38
+      },
+      "date": "2026-12-16",
+      "document": "UU2",
+      "point": "1",
+      "title": "Utgiftsområde 7 Internationellt bistånd",
+      "id": "6091B285-D28F-4DEF-A7DE-9E9273A4DAE6",
+      "session": "2026/27",
+      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=UU2&punkt=1&utformat=HTML",
+      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01uu2/",
+      "point_title": "Statens budget inom utgiftsområde 7",
+      "decision": "committee_approved"
+    },
+    {
+      "party_votes": {
+        "C": {
+          "Ja": 22,
+          "Frånvarande": 3
+        },
+        "KD": {
+          "Frånvarande": 2,
+          "Ja": 20
+        },
+        "L": {
+          "Ja": 17,
+          "Frånvarande": 2
+        },
+        "M": {
+          "Frånvarande": 7,
+          "Ja": 63
+        },
+        "MP": {
+          "Nej": 20,
+          "Frånvarande": 2
+        },
+        "S": {
+          "Nej": 89,
+          "Frånvarande": 10
+        },
+        "SD": {
+          "Ja": 53,
+          "Frånvarande": 9
+        },
+        "V": {
+          "Nej": 27,
+          "Frånvarande": 3
+        }
+      },
+      "totals": {
+        "Nej": 136,
+        "Ja": 175,
+        "Frånvarande": 38
+      },
+      "date": "2026-12-16",
+      "document": "UU1",
+      "point": "2",
+      "title": "Utgiftsområde 5 Internationell samverkan",
+      "id": "63BC5FD8-3F5F-4808-AAB8-9C185D637C49",
+      "session": "2026/27",
+      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=UU1&punkt=2&utformat=HTML",
+      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01uu1/",
+      "point_title": "Återställande av anslag till Sipri",
+      "decision": "committee_approved"
+    },
+    {
+      "party_votes": {
+        "C": {
+          "Ja": 22,
+          "Frånvarande": 3
+        },
+        "KD": {
+          "Ja": 20,
+          "Frånvarande": 2
+        },
+        "L": {
+          "Frånvarande": 2,
+          "Ja": 17
+        },
+        "M": {
+          "Ja": 63,
+          "Frånvarande": 7
+        },
+        "MP": {
+          "Nej": 20,
+          "Frånvarande": 2
+        },
+        "S": {
+          "Nej": 86,
+          "Frånvarande": 10,
+          "Ja": 2,
+          "Avstår": 1
+        },
+        "SD": {
+          "Ja": 52,
+          "Frånvarande": 9,
+          "Nej": 1
         },
         "V": {
           "Nej": 27,
@@ -42,18 +198,70 @@
       },
       "totals": {
         "Ja": 176,
-        "Frånvarande": 37,
-        "Nej": 136
+        "Nej": 134,
+        "Frånvarande": 38,
+        "Avstår": 1
       },
-      "date": "2026-12-09",
-      "document": "FiU1",
-      "point": "2",
-      "title": "Statens budget 2027 – Rambeslutet",
-      "id": "D4FE171F-0762-4773-BD03-D1FB4BAD243E",
+      "date": "2026-12-16",
+      "document": "SfU4",
+      "point": "1",
+      "title": "Utgiftsområde 8 Migration",
+      "id": "C74DB21F-1DAB-42BB-B8E3-341C731BCFD4",
       "session": "2026/27",
-      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=FiU1&punkt=2&utformat=HTML",
-      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01fiu1/",
-      "point_title": "Rambeslutet - utgiftstak, utgiftsramar och inkomsterna i statens budget",
+      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=SfU4&punkt=1&utformat=HTML",
+      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01sfu4/",
+      "point_title": "Statens budget inom utgiftsområde 8",
+      "decision": "committee_approved"
+    },
+    {
+      "party_votes": {
+        "C": {
+          "Ja": 22,
+          "Frånvarande": 3
+        },
+        "KD": {
+          "Frånvarande": 2,
+          "Ja": 20
+        },
+        "L": {
+          "Ja": 17,
+          "Frånvarande": 2
+        },
+        "M": {
+          "Ja": 63,
+          "Frånvarande": 7
+        },
+        "MP": {
+          "Ja": 20,
+          "Frånvarande": 2
+        },
+        "S": {
+          "Ja": 89,
+          "Frånvarande": 10
+        },
+        "SD": {
+          "Ja": 53,
+          "Frånvarande": 9
+        },
+        "V": {
+          "Nej": 27,
+          "Frånvarande": 3
+        }
+      },
+      "totals": {
+        "Ja": 284,
+        "Frånvarande": 38,
+        "Nej": 27
+      },
+      "date": "2026-12-16",
+      "document": "SfU1",
+      "point": "1",
+      "title": "Utgiftsområde 10 Ekonomisk trygghet vid sjukdom och funktionsnedsättning",
+      "id": "292B57E0-1B69-48B4-A32F-9F9C6604EF37",
+      "session": "2026/27",
+      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=SfU1&punkt=1&utformat=HTML",
+      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01sfu1/",
+      "point_title": "Mål för utgiftsområde 10",
       "decision": "committee_approved"
     },
     {
@@ -67,8 +275,61 @@
           "Frånvarande": 2
         },
         "L": {
-          "Ja": 16,
+          "Ja": 17,
+          "Frånvarande": 2
+        },
+        "M": {
+          "Ja": 63,
+          "Frånvarande": 7
+        },
+        "MP": {
+          "Ja": 20,
+          "Frånvarande": 2
+        },
+        "S": {
+          "Ja": 87,
+          "Frånvarande": 11,
+          "Avstår": 1
+        },
+        "SD": {
+          "Ja": 53,
+          "Frånvarande": 9
+        },
+        "V": {
+          "Nej": 27,
           "Frånvarande": 3
+        }
+      },
+      "totals": {
+        "Ja": 282,
+        "Nej": 27,
+        "Frånvarande": 39,
+        "Avstår": 1
+      },
+      "date": "2026-12-16",
+      "document": "CU1",
+      "point": "1",
+      "title": "Utgiftsområde 18 Samhällsplanering, bostadsförsörjning och byggande samt konsumentpolitik",
+      "id": "15AFB4B8-44B0-4AF2-8360-E6B9A8B7CFB7",
+      "session": "2026/27",
+      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=CU1&punkt=1&utformat=HTML",
+      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01cu1/",
+      "point_title": "Bostadspolitiskt mål",
+      "decision": "committee_approved"
+    },
+    {
+      "party_votes": {
+        "C": {
+          "Ja": 22,
+          "Frånvarande": 3
+        },
+        "KD": {
+          "Ja": 20,
+          "Frånvarande": 2
+        },
+        "L": {
+          "Frånvarande": 2,
+          "Ja": 17
         },
         "M": {
           "Ja": 63,
@@ -92,8 +353,59 @@
         }
       },
       "totals": {
-        "Ja": 175,
+        "Ja": 176,
         "Nej": 136,
+        "Frånvarande": 37
+      },
+      "date": "2026-12-09",
+      "document": "FiU1",
+      "point": "2",
+      "title": "Statens budget 2027 – Rambeslutet",
+      "id": "D4FE171F-0762-4773-BD03-D1FB4BAD243E",
+      "session": "2026/27",
+      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=FiU1&punkt=2&utformat=HTML",
+      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01fiu1/",
+      "point_title": "Rambeslutet - utgiftstak, utgiftsramar och inkomsterna i statens budget",
+      "decision": "committee_approved"
+    },
+    {
+      "party_votes": {
+        "C": {
+          "Ja": 22,
+          "Frånvarande": 3
+        },
+        "KD": {
+          "Ja": 20,
+          "Frånvarande": 2
+        },
+        "L": {
+          "Frånvarande": 3,
+          "Ja": 16
+        },
+        "M": {
+          "Ja": 63,
+          "Frånvarande": 7
+        },
+        "MP": {
+          "Nej": 20,
+          "Frånvarande": 2
+        },
+        "S": {
+          "Nej": 89,
+          "Frånvarande": 10
+        },
+        "SD": {
+          "Ja": 54,
+          "Frånvarande": 8
+        },
+        "V": {
+          "Nej": 27,
+          "Frånvarande": 3
+        }
+      },
+      "totals": {
+        "Nej": 136,
+        "Ja": 175,
         "Frånvarande": 38
       },
       "date": "2026-12-09",
@@ -122,24 +434,24 @@
           "Frånvarande": 2
         },
         "M": {
-          "Frånvarande": 7,
-          "Ja": 63
+          "Ja": 63,
+          "Frånvarande": 7
         },
         "MP": {
           "Ja": 20,
           "Frånvarande": 2
         },
         "S": {
-          "Frånvarande": 10,
-          "Ja": 89
+          "Ja": 89,
+          "Frånvarande": 10
         },
         "SD": {
-          "Ja": 54,
-          "Frånvarande": 8
+          "Frånvarande": 8,
+          "Ja": 54
         },
         "V": {
-          "Frånvarande": 4,
-          "Ja": 26
+          "Ja": 26,
+          "Frånvarande": 4
         }
       },
       "totals": {
@@ -192,8 +504,8 @@
         }
       },
       "totals": {
-        "Ja": 158,
         "Nej": 155,
+        "Ja": 158,
         "Frånvarande": 36
       },
       "date": "2026-11-25",
@@ -248,9 +560,9 @@
         }
       },
       "totals": {
-        "Nej": 155,
         "Ja": 156,
         "Frånvarande": 36,
+        "Nej": 155,
         "Avstår": 2
       },
       "date": "2026-11-25",
@@ -262,59 +574,6 @@
       "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=SoU3&punkt=2&utformat=HTML",
       "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01sou3/",
       "point_title": "Förtydligande av lagen",
-      "decision": "committee_approved"
-    },
-    {
-      "party_votes": {
-        "C": {
-          "Ja": 22,
-          "Frånvarande": 3
-        },
-        "KD": {
-          "Ja": 20,
-          "Frånvarande": 2
-        },
-        "L": {
-          "Ja": 17,
-          "Frånvarande": 2
-        },
-        "M": {
-          "Ja": 63,
-          "Frånvarande": 7
-        },
-        "MP": {
-          "Nej": 20,
-          "Frånvarande": 2
-        },
-        "S": {
-          "Ja": 89,
-          "Frånvarande": 10
-        },
-        "SD": {
-          "Ja": 55,
-          "Frånvarande": 7
-        },
-        "V": {
-          "Avstår": 26,
-          "Frånvarande": 3,
-          "Ja": 1
-        }
-      },
-      "totals": {
-        "Ja": 267,
-        "Nej": 20,
-        "Avstår": 26,
-        "Frånvarande": 36
-      },
-      "date": "2026-11-25",
-      "document": "KrU3",
-      "point": "3",
-      "title": "Ny politisk inriktning för ett starkare filmland",
-      "id": "91EBF5B0-E95C-42DB-A2F4-499E158A98E9",
-      "session": "2026/27",
-      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=KrU3&punkt=3&utformat=HTML",
-      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01kru3/",
-      "point_title": "Stödgivning till film",
       "decision": "committee_approved"
     },
     {
@@ -344,21 +603,74 @@
           "Frånvarande": 10
         },
         "SD": {
+          "Ja": 55,
+          "Frånvarande": 7
+        },
+        "V": {
+          "Avstår": 26,
+          "Frånvarande": 3,
+          "Ja": 1
+        }
+      },
+      "totals": {
+        "Ja": 267,
+        "Avstår": 26,
+        "Frånvarande": 36,
+        "Nej": 20
+      },
+      "date": "2026-11-25",
+      "document": "KrU3",
+      "point": "3",
+      "title": "Ny politisk inriktning för ett starkare filmland",
+      "id": "91EBF5B0-E95C-42DB-A2F4-499E158A98E9",
+      "session": "2026/27",
+      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=KrU3&punkt=3&utformat=HTML",
+      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01kru3/",
+      "point_title": "Stödgivning till film",
+      "decision": "committee_approved"
+    },
+    {
+      "party_votes": {
+        "C": {
+          "Frånvarande": 3,
+          "Ja": 22
+        },
+        "KD": {
+          "Ja": 20,
+          "Frånvarande": 2
+        },
+        "L": {
+          "Ja": 17,
+          "Frånvarande": 2
+        },
+        "M": {
+          "Ja": 63,
+          "Frånvarande": 7
+        },
+        "MP": {
+          "Nej": 20,
+          "Frånvarande": 2
+        },
+        "S": {
+          "Ja": 89,
+          "Frånvarande": 10
+        },
+        "SD": {
           "Frånvarande": 7,
           "Ja": 55
         },
         "V": {
           "Avstår": 23,
           "Frånvarande": 3,
-          "Ja": 3,
-          "Nej": 1
+          "Nej": 1,
+          "Ja": 3
         }
       },
       "totals": {
         "Ja": 269,
         "Frånvarande": 36,
-        "Avstår": 23,
-        "Nej": 21
+        "Nej": 21,
+        "Avstår": 23
       },
       "date": "2026-11-25",
       "document": "KrU3",
@@ -374,20 +686,20 @@
     {
       "party_votes": {
         "C": {
-          "Ja": 22,
-          "Frånvarande": 3
+          "Frånvarande": 3,
+          "Ja": 22
         },
         "KD": {
-          "Ja": 20,
-          "Frånvarande": 2
+          "Frånvarande": 2,
+          "Ja": 20
         },
         "L": {
           "Ja": 17,
           "Frånvarande": 2
         },
         "M": {
-          "Ja": 63,
-          "Frånvarande": 7
+          "Frånvarande": 7,
+          "Ja": 63
         },
         "MP": {
           "Avstår": 20,
@@ -398,20 +710,20 @@
           "Frånvarande": 10
         },
         "SD": {
-          "Nej": 54,
           "Frånvarande": 7,
+          "Nej": 54,
           "Avstår": 1
         },
         "V": {
-          "Avstår": 26,
           "Frånvarande": 3,
+          "Avstår": 26,
           "Ja": 1
         }
       },
       "totals": {
-        "Ja": 212,
         "Frånvarande": 36,
         "Nej": 54,
+        "Ja": 212,
         "Avstår": 47
       },
       "date": "2026-11-25",
@@ -461,9 +773,9 @@
         }
       },
       "totals": {
+        "Nej": 46,
         "Ja": 266,
-        "Frånvarande": 37,
-        "Nej": 46
+        "Frånvarande": 37
       },
       "date": "2026-11-25",
       "document": "JuU9",
@@ -487,8 +799,8 @@
           "Frånvarande": 2
         },
         "L": {
-          "Ja": 17,
-          "Frånvarande": 2
+          "Frånvarande": 2,
+          "Ja": 17
         },
         "M": {
           "Ja": 63,
@@ -499,12 +811,12 @@
           "Frånvarande": 2
         },
         "S": {
-          "Frånvarande": 10,
-          "Ja": 89
+          "Ja": 89,
+          "Frånvarande": 10
         },
         "SD": {
-          "Frånvarande": 9,
-          "Ja": 53
+          "Ja": 53,
+          "Frånvarande": 9
         },
         "V": {
           "Ja": 27,
@@ -538,8 +850,8 @@
           "Frånvarande": 2
         },
         "L": {
-          "Frånvarande": 2,
-          "Ja": 17
+          "Ja": 17,
+          "Frånvarande": 2
         },
         "M": {
           "Ja": 62,
@@ -555,12 +867,12 @@
           "Nej": 1
         },
         "SD": {
-          "Frånvarande": 7,
-          "Ja": 55
+          "Ja": 55,
+          "Frånvarande": 7
         },
         "V": {
-          "Frånvarande": 3,
-          "Nej": 27
+          "Nej": 27,
+          "Frånvarande": 3
         }
       },
       "totals": {
@@ -598,12 +910,12 @@
           "Frånvarande": 2
         },
         "MP": {
-          "Ja": 20,
-          "Frånvarande": 2
+          "Frånvarande": 2,
+          "Ja": 20
         },
         "S": {
-          "Ja": 96,
-          "Frånvarande": 3
+          "Frånvarande": 3,
+          "Ja": 96
         },
         "SD": {
           "Nej": 61,
@@ -615,8 +927,8 @@
         }
       },
       "totals": {
-        "Ja": 271,
         "Frånvarande": 17,
+        "Ja": 271,
         "Nej": 61
       },
       "date": "2026-11-18",
@@ -697,8 +1009,8 @@
         },
         "MP": {
           "Ja": 19,
-          "Nej": 1,
-          "Frånvarande": 2
+          "Frånvarande": 2,
+          "Nej": 1
         },
         "S": {
           "Ja": 99
@@ -729,8 +1041,8 @@
     {
       "party_votes": {
         "C": {
-          "Ja": 23,
-          "Frånvarande": 2
+          "Frånvarande": 2,
+          "Ja": 23
         },
         "KD": {
           "Ja": 21,
@@ -13141,8 +13453,8 @@
       "party_votes": {
         "C": {
           "Ja": 16,
-          "Avstår": 2,
-          "Nej": 7
+          "Nej": 7,
+          "Avstår": 2
         },
         "KD": {
           "Ja": 22
@@ -13168,9 +13480,9 @@
         }
       },
       "totals": {
-        "Nej": 158,
-        "Avstår": 63,
         "Ja": 127,
+        "Avstår": 63,
+        "Nej": 158,
         "Frånvarande": 1
       },
       "date": "",
@@ -13250,8 +13562,8 @@
         }
       },
       "totals": {
-        "Ja": 99,
         "Nej": 248,
+        "Ja": 99,
         "Frånvarande": 2
       },
       "date": "",
