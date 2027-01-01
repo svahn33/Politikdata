@@ -1,61 +1,10 @@
 {
-  "updated": "2026-12-31 13:22 UTC",
+  "updated": "2027-01-01 13:52 UTC",
   "status": "synced",
   "session": "2026/27, 2025/26, 2024/25",
   "source": "https://data.riksdagen.se/dataset/katalog/dataset-votering.html",
   "note": "Endast registrerade ledamotsröster. Omfattar de senaste 125 voteringarna per riksmöte samt övriga voteringar i de betänkanden som ingår.",
   "votes": [
-    {
-      "party_votes": {
-        "C": {
-          "Ja": 22,
-          "Frånvarande": 3
-        },
-        "KD": {
-          "Ja": 20,
-          "Frånvarande": 2
-        },
-        "L": {
-          "Frånvarande": 2,
-          "Ja": 17
-        },
-        "M": {
-          "Ja": 63,
-          "Frånvarande": 7
-        },
-        "MP": {
-          "Nej": 20,
-          "Frånvarande": 2
-        },
-        "S": {
-          "Nej": 89,
-          "Frånvarande": 10
-        },
-        "SD": {
-          "Ja": 53,
-          "Frånvarande": 9
-        },
-        "V": {
-          "Nej": 27,
-          "Frånvarande": 3
-        }
-      },
-      "totals": {
-        "Nej": 136,
-        "Ja": 175,
-        "Frånvarande": 38
-      },
-      "date": "2026-12-16",
-      "document": "UbU2",
-      "point": "1",
-      "title": "Utgiftsområde 15 Studiestöd",
-      "id": "82E75974-EF23-45DD-BE79-EF3FD332C85D",
-      "session": "2026/27",
-      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=UbU2&punkt=1&utformat=HTML",
-      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01ubu2/",
-      "point_title": "Mål för utgiftsområde 15",
-      "decision": "committee_approved"
-    },
     {
       "party_votes": {
         "C": {
@@ -97,6 +46,57 @@
         "Nej": 136
       },
       "date": "2026-12-16",
+      "document": "UbU2",
+      "point": "1",
+      "title": "Utgiftsområde 15 Studiestöd",
+      "id": "82E75974-EF23-45DD-BE79-EF3FD332C85D",
+      "session": "2026/27",
+      "source_url": "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=UbU2&punkt=1&utformat=HTML",
+      "document_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_he01ubu2/",
+      "point_title": "Mål för utgiftsområde 15",
+      "decision": "committee_approved"
+    },
+    {
+      "party_votes": {
+        "C": {
+          "Ja": 22,
+          "Frånvarande": 3
+        },
+        "KD": {
+          "Frånvarande": 2,
+          "Ja": 20
+        },
+        "L": {
+          "Ja": 17,
+          "Frånvarande": 2
+        },
+        "M": {
+          "Ja": 63,
+          "Frånvarande": 7
+        },
+        "MP": {
+          "Nej": 20,
+          "Frånvarande": 2
+        },
+        "S": {
+          "Nej": 89,
+          "Frånvarande": 10
+        },
+        "SD": {
+          "Ja": 53,
+          "Frånvarande": 9
+        },
+        "V": {
+          "Nej": 27,
+          "Frånvarande": 3
+        }
+      },
+      "totals": {
+        "Nej": 136,
+        "Ja": 175,
+        "Frånvarande": 38
+      },
+      "date": "2026-12-16",
       "document": "UU2",
       "point": "1",
       "title": "Utgiftsområde 7 Internationellt bistånd",
@@ -126,8 +126,8 @@
           "Frånvarande": 7
         },
         "MP": {
-          "Nej": 20,
-          "Frånvarande": 2
+          "Frånvarande": 2,
+          "Nej": 20
         },
         "S": {
           "Nej": 89,
@@ -216,8 +216,8 @@
     {
       "party_votes": {
         "C": {
-          "Ja": 22,
-          "Frånvarande": 3
+          "Frånvarande": 3,
+          "Ja": 22
         },
         "KD": {
           "Ja": 20,
@@ -228,16 +228,16 @@
           "Frånvarande": 2
         },
         "M": {
-          "Ja": 63,
-          "Frånvarande": 7
+          "Frånvarande": 7,
+          "Ja": 63
         },
         "MP": {
-          "Frånvarande": 2,
-          "Ja": 20
+          "Ja": 20,
+          "Frånvarande": 2
         },
         "S": {
-          "Ja": 89,
-          "Frånvarande": 10
+          "Frånvarande": 10,
+          "Ja": 89
         },
         "SD": {
           "Ja": 53,
@@ -249,9 +249,9 @@
         }
       },
       "totals": {
+        "Frånvarande": 38,
         "Ja": 284,
-        "Nej": 27,
-        "Frånvarande": 38
+        "Nej": 27
       },
       "date": "2026-12-16",
       "document": "SfU1",
@@ -275,12 +275,12 @@
           "Frånvarande": 2
         },
         "L": {
-          "Frånvarande": 2,
-          "Ja": 17
+          "Ja": 17,
+          "Frånvarande": 2
         },
         "M": {
-          "Frånvarande": 7,
-          "Ja": 63
+          "Ja": 63,
+          "Frånvarande": 7
         },
         "MP": {
           "Ja": 20,
@@ -288,16 +288,16 @@
         },
         "S": {
           "Ja": 87,
-          "Avstår": 1,
-          "Frånvarande": 11
+          "Frånvarande": 11,
+          "Avstår": 1
         },
         "SD": {
-          "Frånvarande": 9,
-          "Ja": 53
+          "Ja": 53,
+          "Frånvarande": 9
         },
         "V": {
-          "Nej": 27,
-          "Frånvarande": 3
+          "Frånvarande": 3,
+          "Nej": 27
         }
       },
       "totals": {
@@ -371,8 +371,8 @@
     {
       "party_votes": {
         "C": {
-          "Ja": 22,
-          "Frånvarande": 3
+          "Frånvarande": 3,
+          "Ja": 22
         },
         "KD": {
           "Ja": 20,
@@ -399,13 +399,13 @@
           "Frånvarande": 8
         },
         "V": {
-          "Nej": 27,
-          "Frånvarande": 3
+          "Frånvarande": 3,
+          "Nej": 27
         }
       },
       "totals": {
-        "Nej": 136,
         "Ja": 175,
+        "Nej": 136,
         "Frånvarande": 38
       },
       "date": "2026-12-09",
@@ -430,8 +430,8 @@
           "Frånvarande": 3
         },
         "L": {
-          "Frånvarande": 2,
-          "Ja": 17
+          "Ja": 17,
+          "Frånvarande": 2
         },
         "M": {
           "Frånvarande": 7,
@@ -446,8 +446,8 @@
           "Frånvarande": 10
         },
         "SD": {
-          "Ja": 54,
-          "Frånvarande": 8
+          "Frånvarande": 8,
+          "Ja": 54
         },
         "V": {
           "Ja": 26,
@@ -479,8 +479,8 @@
           "Frånvarande": 2
         },
         "L": {
-          "Frånvarande": 2,
-          "Nej": 17
+          "Nej": 17,
+          "Frånvarande": 2
         },
         "M": {
           "Nej": 63,
@@ -495,8 +495,8 @@
           "Frånvarande": 10
         },
         "SD": {
-          "Frånvarande": 7,
-          "Nej": 55
+          "Nej": 55,
+          "Frånvarande": 7
         },
         "V": {
           "Ja": 27,
@@ -505,8 +505,8 @@
       },
       "totals": {
         "Ja": 158,
-        "Frånvarande": 36,
-        "Nej": 155
+        "Nej": 155,
+        "Frånvarande": 36
       },
       "date": "2026-11-25",
       "document": "SoU3",
@@ -535,8 +535,8 @@
         },
         "M": {
           "Nej": 62,
-          "Avstår": 1,
-          "Frånvarande": 7
+          "Frånvarande": 7,
+          "Avstår": 1
         },
         "MP": {
           "Ja": 18,
@@ -545,13 +545,13 @@
           "Nej": 1
         },
         "S": {
-          "Ja": 89,
-          "Frånvarande": 10
+          "Frånvarande": 10,
+          "Ja": 89
         },
         "SD": {
           "Nej": 54,
-          "Ja": 1,
-          "Frånvarande": 7
+          "Frånvarande": 7,
+          "Ja": 1
         },
         "V": {
           "Ja": 26,
@@ -560,9 +560,9 @@
         }
       },
       "totals": {
-        "Ja": 156,
-        "Frånvarande": 36,
         "Nej": 155,
+        "Frånvarande": 36,
+        "Ja": 156,
         "Avstår": 2
       },
       "date": "2026-11-25",
@@ -615,8 +615,8 @@
       "totals": {
         "Ja": 267,
         "Frånvarande": 36,
-        "Nej": 20,
-        "Avstår": 26
+        "Avstår": 26,
+        "Nej": 20
       },
       "date": "2026-11-25",
       "document": "KrU3",
@@ -661,9 +661,9 @@
         },
         "V": {
           "Avstår": 23,
-          "Nej": 1,
+          "Frånvarande": 3,
           "Ja": 3,
-          "Frånvarande": 3
+          "Nej": 1
         }
       },
       "totals": {
@@ -694,8 +694,8 @@
           "Frånvarande": 2
         },
         "L": {
-          "Frånvarande": 2,
-          "Ja": 17
+          "Ja": 17,
+          "Frånvarande": 2
         },
         "M": {
           "Ja": 63,
@@ -721,9 +721,9 @@
         }
       },
       "totals": {
-        "Nej": 54,
         "Ja": 212,
         "Frånvarande": 36,
+        "Nej": 54,
         "Avstår": 47
       },
       "date": "2026-11-25",
@@ -774,8 +774,8 @@
       },
       "totals": {
         "Ja": 266,
-        "Frånvarande": 37,
-        "Nej": 46
+        "Nej": 46,
+        "Frånvarande": 37
       },
       "date": "2026-11-25",
       "document": "JuU9",
@@ -825,8 +825,8 @@
       },
       "totals": {
         "Ja": 291,
-        "Frånvarande": 38,
-        "Nej": 20
+        "Nej": 20,
+        "Frånvarande": 38
       },
       "date": "2026-11-25",
       "document": "CU2",
@@ -877,8 +877,8 @@
       },
       "totals": {
         "Ja": 264,
-        "Frånvarande": 37,
-        "Nej": 48
+        "Nej": 48,
+        "Frånvarande": 37
       },
       "date": "2026-11-25",
       "document": "CU2",
@@ -922,8 +922,8 @@
           "Frånvarande": 1
         },
         "V": {
-          "Frånvarande": 4,
-          "Ja": 26
+          "Ja": 26,
+          "Frånvarande": 4
         }
       },
       "totals": {
@@ -949,8 +949,8 @@
           "Frånvarande": 2
         },
         "KD": {
-          "Ja": 21,
-          "Frånvarande": 1
+          "Frånvarande": 1,
+          "Ja": 21
         },
         "L": {
           "Ja": 19
@@ -976,8 +976,8 @@
       },
       "totals": {
         "Ja": 292,
-        "Nej": 51,
-        "Frånvarande": 6
+        "Frånvarande": 6,
+        "Nej": 51
       },
       "date": "2026-11-11",
       "document": "KU9",
@@ -13452,9 +13452,9 @@
     {
       "party_votes": {
         "C": {
-          "Ja": 16,
+          "Nej": 7,
           "Avstår": 2,
-          "Nej": 7
+          "Ja": 16
         },
         "KD": {
           "Ja": 22
@@ -13480,8 +13480,8 @@
         }
       },
       "totals": {
-        "Ja": 127,
         "Nej": 158,
+        "Ja": 127,
         "Avstår": 63,
         "Frånvarande": 1
       },
@@ -13521,8 +13521,8 @@
         }
       },
       "totals": {
-        "Ja": 25,
-        "Nej": 324
+        "Nej": 324,
+        "Ja": 25
       },
       "date": "",
       "document": "1103-1",
